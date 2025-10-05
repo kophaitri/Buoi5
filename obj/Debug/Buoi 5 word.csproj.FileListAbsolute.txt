@@ -1,0 +1,10 @@
+F:\Mon1\Buoi 5 word\bin\Debug\Buoi 5 word.exe.config
+F:\Mon1\Buoi 5 word\bin\Debug\Buoi 5 word.exe
+F:\Mon1\Buoi 5 word\bin\Debug\Buoi 5 word.pdb
+F:\Mon1\Buoi 5 word\obj\Debug\Buoi 5 word.csproj.AssemblyReference.cache
+F:\Mon1\Buoi 5 word\obj\Debug\Buoi_5_word.Form1.resources
+F:\Mon1\Buoi 5 word\obj\Debug\Buoi_5_word.Properties.Resources.resources
+F:\Mon1\Buoi 5 word\obj\Debug\Buoi 5 word.csproj.GenerateResource.cache
+F:\Mon1\Buoi 5 word\obj\Debug\Buoi 5 word.csproj.CoreCompileInputs.cache
+F:\Mon1\Buoi 5 word\obj\Debug\Buoi 5 word.exe
+F:\Mon1\Buoi 5 word\obj\Debug\Buoi 5 word.pdb
